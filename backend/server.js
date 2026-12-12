@@ -55,8 +55,8 @@ async function startServer() {
     await ensureClinicSpecialties();
     await Booking.init();
 
-    app.listen(port, '127.0.0.1', () => {
-      console.log(`ClinicFlow Integrated API running on http://127.0.0.1:${port}`);
+    app.listen(port, '0.0.0.0', () => {
+     console.log(`ClinicFlow Integrated API running on port ${port}`);
     });
 
     if (process.env.EMAIL_USER && process.env.EMAIL_APP_PASSWORD) {
