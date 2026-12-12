@@ -1,0 +1,38 @@
+ClinicFlow - تجهيز GitHub
+========================
+
+محتويات هذه الحزمة:
+- .gitignore: يمنع رفع node_modules وملفات .env وملفات البناء والسجلات والنسخ الاحتياطية المحلية.
+- backend/.env.example: نموذج إعدادات Backend بدون أسرار.
+- frontend/.env.example: نموذج إعدادات Frontend بدون أسرار.
+
+طريقة الاستخدام:
+1) فك الضغط.
+2) انسخ .gitignore إلى جذر المشروع ClinicFlow-Integrated.
+3) انسخ backend/.env.example إلى مجلد backend في المشروع.
+4) انسخ frontend/.env.example إلى مجلد frontend في المشروع.
+5) لا تستبدل ملفات .env المحلية. لا تحذفها؛ ستظل مستخدمة محليًا لكنها مستثناة من Git.
+6) أنشئ Repository جديدًا على GitHub واجعله Private.
+7) افتح Terminal في جذر المشروع، ثم نفذ:
+
+   git init -b main
+   git status
+   git add .
+   git status
+
+8) راجع قائمة الملفات قبل commit. تأكد من عدم ظهور أي ملف .env أو بيانات مرضى فعلية أو نسخ احتياطية.
+9) إذا كانت القائمة سليمة، نفّذ:
+
+   git commit -m "Initial ClinicFlow upload"
+   git remote add origin https://github.com/YOUR-USERNAME/ClinicFlow.git
+   git push -u origin main
+
+استبدل YOUR-USERNAME باسم حسابك الحقيقي.
+
+إذا كان المشروع مربوطًا بـGit بالفعل، لا تنفذ git init ولا تضف remote مكررًا.
+
+تحذير:
+- لا ترفع ملفات .env الفعلية أو كلمات مرور Gmail أو مفاتيح التوقيع.
+- لا ترفع بيانات مرضى حقيقية أو تصدير MongoDB.
+- ملفات .env.example نماذج فقط، ولا تعمل مكان .env المحلي.
+- إذا سبق رفع سر إلى GitHub، حذف الملف في commit جديد لا يزيل السر من تاريخ Git؛ غيّر السر/ألغِه أولًا.

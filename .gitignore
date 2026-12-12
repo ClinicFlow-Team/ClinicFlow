@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files / secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Build output
+**/dist/
+**/build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.bson
+*.dump
+*.bak
+*.backup
+
+# Archives and local backups
+*.zip
+ClinicFlow-Integrated-BACKUP/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime uploads / temp files
+backend/uploads/
+backend/tmp/

@@ -1,0 +1,29 @@
+@media (max-width: 1024px) {
+  .cf-hero-grid { grid-template-columns: 1fr; }
+  .cf-col-6, .cf-col-5, .cf-col-7 { grid-column: span 1 / span 1; }
+  .cf-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cf-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .admin-sidebar {
+    position: fixed !important;
+    inset-inline-start: -280px;
+    top: 0;
+    bottom: 0;
+    z-index: 950;
+    transition: inset-inline-start 0.25s ease;
+  }
+  .admin-sidebar.open {
+    inset-inline-start: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .cf-container { padding-inline: var(--space-md); }
+  .cf-nav-links { display: none; }
+  .cf-mobile-menu-btn { display: inline-flex; }
+  .cf-btn-nav-text { display: none; }
+  .cf-grid-4, .cf-grid-3, .cf-grid-2 { grid-template-columns: 1fr; }
+  .cf-media-frame img { height: 240px; }
+  .cf-footer-inner { flex-direction: column; text-align: center; }
+  .login-split { grid-template-columns: 1fr !important; }
+  .login-banner { display: none !important; }
+}
